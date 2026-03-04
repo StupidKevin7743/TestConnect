@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitcoin Pulse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Realtime crypto monitor</p>
+        <h1>Bitcoin Pulse</h1>
+        <p class="subtitle">
+          Track BTC/USDT market activity as it happens. Live ticker updates stream from Binance.
+        </p>
+      </header>
+
+      <section class="price-card" aria-live="polite">
+        <div class="price-meta">
+          <span class="label">Current price</span>
+          <span id="connectionStatus" class="connection connecting">Connecting…</span>
+        </div>
+        <p id="priceDisplay" class="price">--</p>
+        <div class="stats-grid">
+          <article>
+            <h2>24h Change</h2>
+            <p id="changeDisplay">--</p>
+          </article>
+          <article>
+            <h2>24h High</h2>
+            <p id="highDisplay">--</p>
+          </article>
+          <article>
+            <h2>24h Low</h2>
+            <p id="lowDisplay">--</p>
+          </article>
+          <article>
+            <h2>Last Update</h2>
+            <p id="timestampDisplay">--</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="activity-card">
+        <h2>Recent ticks</h2>
+        <ul id="tickList" class="tick-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
