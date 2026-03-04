@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitcoin Pulse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <h1>Bitcoin Pulse</h1>
+          <p class="subtitle">Live BTC-USD interaction surface</p>
+        </div>
+        <div class="status-wrap">
+          <span id="connectionDot" class="status-dot"></span>
+          <span id="connectionLabel">Connecting…</span>
+        </div>
+      </header>
+
+      <section class="price-grid">
+        <article class="tile">
+          <h2>Current Price</h2>
+          <p id="currentPrice" class="value">--</p>
+        </article>
+        <article class="tile">
+          <h2>24h Change</h2>
+          <p id="change24h" class="value">--</p>
+        </article>
+        <article class="tile">
+          <h2>Session High</h2>
+          <p id="sessionHigh" class="value">--</p>
+        </article>
+        <article class="tile">
+          <h2>Session Low</h2>
+          <p id="sessionLow" class="value">--</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Live Trend</h2>
+          <div class="controls" role="group" aria-label="Chart time window">
+            <button class="range-btn active" data-window="60">1m</button>
+            <button class="range-btn" data-window="300">5m</button>
+            <button class="range-btn" data-window="900">15m</button>
+          </div>
+        </div>
+        <canvas id="chart" width="960" height="320" aria-label="Bitcoin price line chart"></canvas>
+        <div class="meta">
+          <span>Samples: <strong id="sampleCount">0</strong></span>
+          <span>Last update: <strong id="lastUpdate">--</strong></span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
